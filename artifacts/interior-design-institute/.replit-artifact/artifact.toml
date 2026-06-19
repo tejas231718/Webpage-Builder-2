@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Interior Design Institute"
+version = "1.0.0"
+id = "artifacts/interior-design-institute"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23362
+
+[services.development]
+run = "pnpm --filter @workspace/interior-design-institute run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/interior-design-institute", "run", "build" ]
+publicDir = "artifacts/interior-design-institute/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23362"
+BASE_PATH = "/"

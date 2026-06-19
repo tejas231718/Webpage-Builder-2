@@ -1,0 +1,292 @@
+Create a modern, premium, fully responsive landing page for an **Interior Design Institute**. The overall design should be inspired by the layout, typography, spacing, visual hierarchy, and premium feel of the reference website, but it must be an original design without copying any copyrighted content.
+
+**Reference Website:**
+https://ads.aaft.com/interior-design-degree-course
+
+## Design Requirements
+
+* Premium, modern, elegant, and professional UI.
+* Follow a luxury education website style.
+* Use the same design language as the reference website:
+
+  * Large bold headings
+  * Elegant typography
+  * Similar heading color style
+  * Premium button styles
+  * Modern card layouts
+  * Rounded corners (18–24px)
+  * Soft shadows
+  * Smooth hover effects
+  * Plenty of white space
+  * Clean grid layout
+  * Attractive gradients where appropriate
+* The page should look visually appealing on Desktop, Tablet, and Mobile.
+* Use smooth scroll animations throughout the page.
+
+## Typography
+
+Use premium Google Fonts similar to the reference website.
+
+Recommended:
+
+* Poppins
+* Manrope
+* Plus Jakarta Sans
+
+Headings should be bold, modern, and impactful.
+
+Subheadings should have comfortable line height and spacing.
+
+## Color Theme
+
+Use a premium education-inspired color palette.
+
+* Dark Blue / Navy
+* Gold Accent
+* White Background
+* Light Gray Sections
+* Soft Gradient Backgrounds
+* High contrast CTA buttons
+
+Do not use overly bright colors.
+
+## Landing Page Sections
+
+### 1. Hero Banner
+
+Create a full-width hero section.
+
+**Left Side**
+
+* Small badge ("Admissions Open 2026")
+* Large compelling heading
+* Short description
+* Key highlights with icons
+* CTA Buttons:
+
+  * Apply Now
+  * Download Brochure
+
+**Right Side**
+Admission Enquiry Form
+
+Fields:
+
+* Full Name
+* Mobile Number
+* Email Address
+* City
+* Select Course
+* Submit Button
+
+The form card should have:
+
+* Rounded corners
+* Premium shadow
+* Sticky on desktop while scrolling (optional)
+
+Use a modern interior design background image with a dark overlay.
+
+---
+
+### 2. Counter Section
+
+Display animated statistics.
+
+Example:
+
+* 35+ Years of Excellence
+* 50,000+ Alumni
+* 1000+ Recruiters
+* 100% Placement Assistance
+* 500+ Industry Partners
+
+Use animated counters with attractive icon cards.
+
+---
+
+### 3. About Us
+
+Create a two-column layout.
+
+Left:
+
+* Interior Design Institute image
+
+Right:
+
+* About heading
+* Description
+* Bullet points
+* CTA button
+
+Include subtle animations.
+
+---
+
+### 4. Why Choose Us
+
+Create an attractive icon-card section.
+
+Include 6–8 feature cards.
+
+Examples:
+
+* Industry Expert Faculty
+* Live Design Projects
+* Modern Design Studios
+* Placement Assistance
+* International Exposure
+* Internship Opportunities
+* AI-Based Learning
+* Practical Workshops
+
+Cards should have hover animation.
+
+---
+
+### 5. Interior Design Courses
+
+Display 4 premium course cards.
+
+Each card should contain:
+
+* Course Image
+* Course Name
+* Short Description
+* Duration
+* Eligibility
+* Learn More Button
+
+The cards should have equal height with premium hover effects.
+
+---
+
+### 6. Our Alumni
+
+Create a modern alumni showcase.
+
+Include:
+
+* Student Photos
+* Name
+* Current Company
+* Position
+
+Display as a responsive carousel.
+
+---
+
+### 7. Testimonials
+
+Create a premium testimonial slider.
+
+Each testimonial should include:
+
+* Student Photo
+* Name
+* Course
+* Review
+* 5-Star Rating
+
+Cards should have a clean and elegant design.
+
+---
+
+### 8. FAQ
+
+Create an accordion FAQ section.
+
+Include 8–10 common admission-related questions.
+
+Use smooth open/close animations.
+
+---
+
+### 9. Final CTA Section
+
+Create a premium full-width CTA banner.
+
+Include:
+
+Large Heading
+
+"Admissions Open for 2026"
+
+Short description
+
+Buttons:
+
+* Apply Now
+* Download Brochure
+
+Use a modern gradient background.
+
+---
+
+## Footer
+
+Include:
+
+* Logo
+* Quick Links
+* Contact Information
+* Social Media Icons
+* Copyright
+
+Simple and elegant.
+
+---
+
+## Animations
+
+Use:
+
+* AOS Scroll Animation
+* Fade Up
+* Fade Left
+* Fade Right
+* Zoom In
+* Counter Animation
+* Button Hover Effects
+* Card Hover Effects
+* Smooth Scrolling
+
+Animations should be elegant and not excessive.
+
+---
+
+## Technical Requirements
+
+Generate complete frontend code using:
+
+* HTML5
+* CSS3
+* Bootstrap 5
+* JavaScript
+
+Libraries:
+
+* Bootstrap 5
+* AOS Animation
+* Swiper.js (Testimonials & Alumni)
+* Font Awesome Icons
+
+The layout must be:
+
+* Fully Responsive
+* Pixel Perfect
+* SEO Friendly
+* Fast Loading
+* Cross Browser Compatible
+* Clean, well-structured, and commented code
+
+Use proper semantic HTML tags.
+
+Organize the code into separate files:
+
+* index.html
+* style.css
+* script.js
+
+The design should feel premium, modern, luxurious, and conversion-focused, matching the visual quality and professional appearance of the reference landing page while remaining completely original.
