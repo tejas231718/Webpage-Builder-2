@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "AOFKcQZwXMlJAD7w5_Xta"
+uri = "file://interior-design-institute.zip"
+type = "unspecified"
+title = "Interior Design Institute — All Source Files"
